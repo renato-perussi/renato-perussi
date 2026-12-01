@@ -12,7 +12,7 @@ Minha base é em **Ciências Econômicas**, com formação técnica em **Tecnolo
 
 Troquei a planilha pelo código, mas continuo fazendo a mesma coisa: transformar número em decisão.
 
-Gosto de projetos que unem contexto de negócio e código: dashboards, automações e análises que ajudam na tomada de decisão. Meus temas de interesse são **finanças, e-commerce e mercado imobiliário**.
+Gosto de projetos que unem contexto de negócio e código: dashboards, automações e análises que ajudam na tomada de decisão. Meus temas de interesse são **finanças, e-commerce, mercado imobiliário e inteligência artificial**.
 
 ## Stack
 
@@ -71,4 +71,4 @@ Dashboard em Streamlit para análise de vendas: receita, desempenho por produto,
 
 ---
 
-<sub>Tem loja no Mercado Livre ou imobiliária na região e quer transformar seus dados em decisão? Me chama.</sub>
+<sub>Tem loja no Mercado Livre, imobiliária na região ou quer aplicar inteligência artificial no seu negócio? Me chama.</sub>
