@@ -8,7 +8,9 @@
 
 ## Sobre
 
-Minha base é em **Ciências Econômicas**, com formação técnica em **Tecnologia**. Hoje aprofundo meus estudos em **Análise de Dados,  Ciência de Dados** e **Desenvolvimento Web**, usando Python como ferramenta principal.
+Minha base é em **Ciências Econômicas**, com formação técnica em **Tecnologia**. Hoje aprofundo meus estudos em **Análise de Dados, Ciência de Dados** e **Desenvolvimento Web**, usando Python como ferramenta principal.
+
+Troquei a planilha pelo código, mas continuo fazendo a mesma coisa: transformar número em decisão.
 
 Gosto de projetos que unem contexto de negócio e código: dashboards, automações e análises que ajudam na tomada de decisão. Meus temas de interesse são **finanças, e-commerce e mercado imobiliário**.
 
@@ -69,4 +71,4 @@ Dashboard em Streamlit para análise de vendas: receita, desempenho por produto,
 
 ---
 
-<sub>Aberto a colaborações e oportunidades em dados, análise e desenvolvimento com Python.</sub>
+<sub>Tem loja no Mercado Livre ou imobiliária na região e quer transformar seus dados em decisão? Me chama.</sub>
