@@ -36,7 +36,7 @@ Gosto de projetos que unem contexto de negócio e código: dashboards, automaç�
 
 ## Projetos em destaque
 
-**🏠 [vertice_imoveis](https://github.com/renato-perussi/vertice_imoveis)**  
+**🏠 [vertice_imoveis](https://vertice-imoveis.onrender.com/)**  
 Agregador de anúncios imobiliários de São João da Boa Vista (SP): scrapers de 11 imobiliárias, filtros por bairro/preço/R$/m² e API REST (Django + DRF).
 
 **📊 [seller_analytics_mercado_livre](https://github.com/renato-perussi/seller_analytics_mercado_livre)**  
