@@ -1,6 +1,6 @@
 # Renato Perussi
 
-**Economia e negócios como contexto, Python como ferramenta.**
+Troquei a planilha pelo código, mas continuo fazendo a mesma coisa: **transformar número em decisão**.
 
 📍 Brasil
 
@@ -9,8 +9,6 @@
 ## Sobre
 
 Minha base é em **Ciências Econômicas**, com formação técnica em **Tecnologia**. Hoje aprofundo meus estudos em **Análise de Dados, Ciência de Dados** e **Desenvolvimento Web**, usando Python como ferramenta principal.
-
-Troquei a planilha pelo código, mas continuo fazendo a mesma coisa: transformar número em decisão.
 
 Gosto de projetos que unem contexto de negócio e código: dashboards, automações e análises que ajudam na tomada de decisão. Meus temas de interesse são **finanças, e-commerce, mercado imobiliário e inteligência artificial**.
 
@@ -39,16 +37,16 @@ Gosto de projetos que unem contexto de negócio e código: dashboards, automaç�
 **🏠 [vertice_imoveis](https://vertice-imoveis.onrender.com/)**  
 Agregador de anúncios imobiliários de São João da Boa Vista (SP): scrapers de 11 imobiliárias, filtros por bairro/preço/R$/m² e API REST (Django + DRF).
 
-**📊 [seller_analytics_mercado_livre](https://github.com/renato-perussi/seller_analytics_mercado_livre)**  
+**📊 [seller_analytics_mercado_livre](https://github.com/renato-perussi/seller_analytics_mercado_livre)** · [ver demo](https://selleranalyticsmercadolivre.vercel.app)
 Painel full-stack (React + Python) para performance comercial no Mercado Livre: ingestão de CSVs, KPIs executivos, evolução temporal e conciliação financeira (bruto → líquido).
 
-**📈 [B3_Stocks_Dashboard](https://github.com/renato-perussi/B3_Stocks_Dashboard)**  
+**📈 [B3_Stocks_Dashboard](https://github.com/renato-perussi/B3_Stocks_Dashboard)** · [ver demo](https://b3stocksdashboard.streamlit.app/)
 Dashboard em Streamlit para análise estatística de ações da B3, com visualizações financeiras e foco em suporte à decisão.
 
-**🏠 [CFI](https://github.com/renato-perussi/CFI)**  
+**💰 [CFI](https://github.com/renato-perussi/CFI)** · [ver demo](https://cfi-sable.vercel.app)
 Ferramenta gratuita para simular e comparar financiamentos imobiliários pelos sistemas SAC e Price (React + TypeScript).
 
-**🛒 [Vendas_Mercado_Livre](https://github.com/renato-perussi/Vendas_Mercado_Livre)**  
+**🛒 [Vendas_Mercado_Livre](https://github.com/renato-perussi/Vendas_Mercado_Livre)** · [ver demo](https://vendasmercadolivre.streamlit.app/)
 Dashboard em Streamlit para análise de vendas: receita, desempenho por produto, sazonalidade e distribuição geográfica.
 
 <details>
@@ -62,13 +60,6 @@ Dashboard em Streamlit para análise de vendas: receita, desempenho por produto,
 
 </details>
 
-## GitHub em números
-
-<div align="left">
-<img height="165" alt="Estatísticas do GitHub de Renato Perussi" src="https://github-stats-extended.vercel.app/api?username=renato-perussi&show_icons=true&hide_title=true&hide_border=true&theme=github_dark&locale=pt-br&rank_icon=github" />
-<img height="165" alt="Linguagens mais usadas por Renato Perussi" src="https://github-stats-extended.vercel.app/api/top-langs/?username=renato-perussi&layout=compact&hide_border=true&theme=github_dark&locale=pt-br&langs_count=8" />
-</div>
-
 ---
 
-<sub>Tem loja no Mercado Livre, imobiliária na região ou quer aplicar inteligência artificial no seu negócio? Me chama.</sub>
+<sub>Tem loja no Mercado Livre, imobiliária na região ou quer aplicar inteligência artificial no seu negócio? [Me chama](https://www.instagram.com/renato.perussi/).</sub>
